@@ -14,9 +14,9 @@
     "url": "https://github.com/belladev250/book-library-react-nextjs-graphql/issues"
   },
   "scripts": {
-    "dev": "node init && next dev -p 8888",
-    "build": "node init && next build",
-    "start": "node init && next start",
+    "dev": "next dev -p 8888",
+    "build": "next build",
+    "start": "next start",
     "lint": "next lint",
     "prisma:migrate:dev": "npx prisma migrate dev",
     "prisma:migrate:dev:create": "npx prisma migrate dev --create-only",
